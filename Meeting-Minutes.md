@@ -1,18 +1,18 @@
-Meeting #2
+**Meeting #2**
 
-|Info                    |       |Roll Call                                                                  |
-|------------------------|       |---------------------------------------------------------------------------|
-|Date  |02/10/2025       |       |Status     |                           Attendees                           |
-|Time  |5:30 PM - 6:00 PM|       |-----------|---------------------------------------------------------------|
-|Format|Online           |       |Present    |Jana AH, Jana AN, Lyne, Yasmine, Kerollos, Christopher, Mohamad|
-                                 |Absent     |-                                                              |
+***
 
-//**Overview**
 
+|Info                    |       
+|------------------------|       
+|Date  |02/10/2025       |       
+|Time  |5:30 PM - 6:00 PM|       
+|Format|Online           |      
+                                
 **Progress Report**
 * Decided the following roles to the following people:
-> Frontend: Kerollos, Christopher, Mohamad, Jana AN
-> Backend : Jana AH, Lyne, Yasmine
+   Frontend: Kerollos, Christopher, Mohamad, Jana AN
+   Backend : Jana AH, Lyne, Yasmine
 * Jana AH will work on the User model
 * Lyne will work on Event model
 * Front end is doing the structure and setup
