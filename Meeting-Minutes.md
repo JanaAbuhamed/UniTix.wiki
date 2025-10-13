@@ -186,11 +186,15 @@ Backend : Jana AH, Lyne, Yasmine
 **Problems Encountered**
 * Difficult to solve merge conflicts encountered in views.py 
 * Issues incoming frontend team is facing while connecting to database
+* Issues with organizerdashboard (merge conflicts)
+* Organizer pages not linked 
+* Issues with organizer profile update feature (to fix)
+* Yasmine encountered issues with organizer login
 
 
 **Sharing of information**
 * Progress with APIs was shared among teammates
 * Chris finished up events page
-* Yasmine encountered issues with organizer login
 * Admin panel is discussed and ultimately assigned to Chris to work on (similar to work he did on events page for student dashboard)
 * Features are tested 
+* Fixing events list so it just shows only ACCEPTED events and not PENDING
