@@ -12,7 +12,7 @@
 | ✅ **Present**    | Jana AH, Jana AN, Lyne, Yasmine, Kerollos, Christopher, Mohamad |
 | ❌ **Absent**     | – |
 
-*Progress Report**
+**Progress Report**
 * Reviewed sprint 1 instructions
 * Discussed each teammate's skills to later determine roles
 
@@ -79,7 +79,7 @@ Backend : Jana AH, Lyne, Yasmine
 | ❌ **Absent**     | – |
 
 
-*Progress Report**
+**Progress Report**
 * Backend team shared progress for database implementation
 * Frontend team needed frontend pages and divide them amongst eachother
 * Made issues for features and assigned them to teammates 
@@ -111,7 +111,7 @@ Backend : Jana AH, Lyne, Yasmine
 | ❌ **Absent**     | Christopher |
 
 
-*Progress Report**
+**Progress Report**
 * Backend team shared progress for database implementation with TA
 * TA helped backend team with their API connections issues
 * Jana AH found the issue with her database connection and was able to fix it
@@ -145,7 +145,7 @@ Backend : Jana AH, Lyne, Yasmine
 | ❌ **Absent**     | – |
 
 
-*Progress Report**
+**Progress Report**
 * Frontend is now completely finished
 * TA has given an idea of what has to be done through communication on discord
 * 50% of work is now done and just needs to be reviewed (API connections)
@@ -176,7 +176,7 @@ Backend : Jana AH, Lyne, Yasmine
 | ❌ **Absent**     | Jana AN |
 
 
-*Progress Report**
+**Progress Report**
 * API connection (back/front) is now 70% complete
 * Large part of TA's checklist is now highlighted as done
 * Authentication and authorization and events page are now completely done
