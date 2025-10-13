@@ -64,7 +64,7 @@ Backend : Jana AH, Lyne, Yasmine
 * Still have authentication to work on
 * next meeting: divide features
 
-##  **Meeting 3**
+##  **Meeting #3**
 ***
 | **Info** | **Details** |   
 |-----------|-------------|
@@ -82,12 +82,115 @@ Backend : Jana AH, Lyne, Yasmine
 *Progress Report**
 * Backend team shared progress for database implementation
 * Frontend team needed frontend pages and divide them amongst eachother
-* made issues for features and assigned them to teammates 
-* models 
+* Made issues for features and assigned them to teammates 
+* Models 
 
 **Problems Encountered**
-* still some issues with API, connecting frontend with backend
+* Still some issues with API, connecting frontend with backend
 
 
 **Sharing of information**
+* Frontend pages are mostly done except for few that were mentioned in meeting
+* Backend team is getting more comfortable with working with backend
+* Part of frontend team is requested to start helping with backend
+* Jana AN will lead with frontend and will assign work for the rest of frontend team
 
+##  **Meeting #4**
+***
+| **Info** | **Details** |   
+|-----------|-------------|
+| **Date**  | 09/10/2025  |   
+| **Time**  | 3:00 PM – 6:30 PM |   
+| **Format**|🧍 In-Person    |   
+ 
+| **Roll Call** | **List** |
+|----------------|-----------|
+| **Status**     | **Attendees** |
+| ✅ **Present**    | Jana AH, Jana AN, Lyne, Yasmine, Kerollos, Mohamad |
+| ❌ **Absent**     | Christopher |
+
+
+*Progress Report**
+* Backend team shared progress for database implementation with TA
+* TA helped backend team with their API connections issues
+* Jana AH found the issue with her database connection and was able to fix it
+* Frontend team connected their pages together and finished up what they had to do
+
+**Problems Encountered**
+* Some issues with API still persist
+* Each person in the team had a different idea of how the website should run 
+
+
+**Sharing of information**
+* More frontend pages are required
+* Backend team is starting to work on authentication (log in, sign up)
+* Discussed what is left to be done in sprint 2
+* Discussed resources that can help in completing unfamiliar tasks
+* Worked together as back and front end to discuss any difficulties and possible solutions
+* Frontend team now consists off just Jana AN with Jana AH helping out
+
+##  **Meeting #5**
+***
+| **Info** | **Details** |   
+|-----------|-------------|
+| **Date**  | 10/10/2025  |   
+| **Time**  | 10:00 PM – 11 PM |   
+| **Format**|💻 Online    |   
+ 
+| **Roll Call** | **List** |
+|----------------|-----------|
+| **Status**     | **Attendees** |
+| ✅ **Present**    | Jana AH, Jana AN, Lyne, Yasmine, Kerollos, Christopher, Mohamad |
+| ❌ **Absent**     | – |
+
+
+*Progress Report**
+* Frontend is now completely finished
+* TA has given an idea of what has to be done through communication on discord
+* 50% of work is now done and just needs to be reviewed (API connections)
+
+**Problems Encountered**
+* Difficult to solve merge conflicts encountered on branches that were not supposed to be causing issues
+* Some confusion the incoming frontend team is having with understanding backend
+
+
+**Sharing of information**
+* Work in the backend was now split among everyone
+* Together went over some issues happening and discussed possible solutions
+* Reviewed sprint 2 requirements to ensure everyone was on the right track
+* API connections are making more sense to everyone, backend team explained process to incoming frontend team
+
+##  **Meeting #6**
+***
+| **Info** | **Details** |   
+|-----------|-------------|
+| **Date**  | 12/10/2025  |   
+| **Time**  | 9:30 AM – 11 AM |   
+| **Format**|💻 Online    |   
+ 
+| **Roll Call** | **List** |
+|----------------|-----------|
+| **Status**     | **Attendees** |
+| ✅ **Present**    | Jana AH, Lyne, Yasmine, Kerollos, Christopher, Mohamad |
+| ❌ **Absent**     | Jana AN |
+
+
+*Progress Report**
+* API connection (back/front) is now 70% complete
+* Large part of TA's checklist is now highlighted as done
+* Authentication and authorization and events page are now completely done
+* Most work is done and just needs to be merged
+* Jana AH fixed bugs encountered in organizerdashboard.html
+
+**Problems Encountered**
+* Difficult to solve merge conflicts encountered in views.py 
+* Issues incoming frontend team is facing while connecting to database
+
+
+**Sharing of information**
+* Progress with APIs was shared among teammates
+* Chris finished up events page
+* Yasmine encountered issues with organizer login
+* Admin panel is discussed and ultimately assigned to Chris to work on (similar to work he did on events page for student dashboard
+* Story points to be added to user stories (Jana AN)
+* Features are tested 
