@@ -54,7 +54,6 @@ Backend : Jana AH, Lyne, Yasmine
 * Front end team is doing the structure and setup
 
 **Problems Encountered**
-* The team realized they were behind :(
 * Backend is struggling with adding API to the models (will ask TA for help)
 * First time working on backend for the team. Will self-teach.
 
@@ -198,3 +197,36 @@ Backend : Jana AH, Lyne, Yasmine
 * Admin panel is discussed and ultimately assigned to Chris to work on (similar to work he did on events page for student dashboard)
 * Features are tested 
 * Fixing events list so it just shows only ACCEPTED events and not PENDING
+
+## **Meeting #7**
+***
+| **Info** | **Details** |   
+|-----------|-------------|
+| **Date**  | 12/10/2025  |   
+| **Time**  | 9:30 PM – 10:30 PM |   
+| **Format**| 💻 Online     |   
+ 
+| **Roll Call** | **List** |
+|----------------|-----------|
+| **Status**     | **Attendees** |
+| ✅ **Present**    | Jana AH, Jana AN, Lyne, Yasmine, Kerollos, Christopher, Mohamad |
+| ❌ **Absent**     | – |
+                                
+**Progress Report**
+* Discussed everything that had been done so far
+* Looked over all the work that was merged and also work on branches that have not been merged yet
+* Went through the website together to see if there are any issues
+* Discussed what should be fixed and worked on before the deadline 
+
+**Problems Encountered**
+* Some bugs in Organizer's sign up
+* Christopher's work was not working on anyone else's server but his
+* Student calendar backend not connecting 
+
+**Sharing of information**
+* Work on sprint 3 issues should be done
+* Fixing of the sign up bug should be done
+* Working on the backend and merging branches
+* Fixing up meeting minutes
+* Quickly discuss what will happen in next meeting and a quick look at sprint 3
+
