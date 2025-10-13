@@ -94,6 +94,7 @@ Backend : Jana AH, Lyne, Yasmine
 * Backend team is getting more comfortable with working with backend
 * Part of frontend team is requested to start helping with backend
 * Jana AN will lead with frontend and will assign work for the rest of frontend team
+* Story points to be added to user stories (Jana AN)
 
 ##  **Meeting #4**
 ***
@@ -191,6 +192,5 @@ Backend : Jana AH, Lyne, Yasmine
 * Progress with APIs was shared among teammates
 * Chris finished up events page
 * Yasmine encountered issues with organizer login
-* Admin panel is discussed and ultimately assigned to Chris to work on (similar to work he did on events page for student dashboard
-* Story points to be added to user stories (Jana AN)
+* Admin panel is discussed and ultimately assigned to Chris to work on (similar to work he did on events page for student dashboard)
 * Features are tested 
