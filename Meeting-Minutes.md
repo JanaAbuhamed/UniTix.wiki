@@ -230,3 +230,31 @@ Backend : Jana AH, Lyne, Yasmine
 * Fixing up meeting minutes
 * Quickly discuss what will happen in next meeting and a quick look at sprint 3
 
+## **Meeting #8**
+***
+| **Info** | **Details** |   
+|-----------|-------------|
+| **Date**  | 15/10/2025  |   
+| **Time**  | 9:00 PM – 9:30 PM |   
+| **Format**| 💻 Online     |   
+ 
+| **Roll Call** | **List** |
+|----------------|-----------|
+| **Status**     | **Attendees** |
+| ✅ **Present**    | Jana AH, Jana AN, Yasmine, Kerollos, Christopher, Mohamad |
+| ❌ **Absent**     | Lyne |
+                                
+**Progress Report**
+* Went over sprint 2 requirements one last time 
+* Looked over sprint 3 requirements
+* Opened issues based on sprint 3 requirements 
+
+**Problems Encountered**
+* Some bugs in Sprint 2 required features
+* Continuous integration overlooked :/
+
+**Sharing of information**
+* Fix up issues in sprint 2 features
+* Work on continuous integration
+* Creating more issues for sprint 3
+
