@@ -9,7 +9,7 @@
 | **Roll Call** | **List** |
 |----------------|-----------|
 | **Status**     | **Attendees** |
-| ✅ **Present**    | Jana AH, Jana AN, Lyne, Yasmine, Kerollos, Christopher, Mohamad |
+| ✅ **Present**    | Jana AH, Jana AN, Lyne, Yasmine, Kerollos, Christopher, Mohammad |
 | ❌ **Absent**     | – |
 
 **Progress Report**
@@ -37,7 +37,7 @@
 | **Roll Call** | **List** |
 |----------------|-----------|
 | **Status**     | **Attendees** |
-| ✅ **Present**    | Jana AH, Jana AN, Lyne, Yasmine, Kerollos, Christopher, Mohamad |
+| ✅ **Present**    | Jana AH, Jana AN, Lyne, Yasmine, Kerollos, Christopher, Mohammad |
 | ❌ **Absent**     | – |
                                 
 **Progress Report**
@@ -47,7 +47,7 @@
 * Deciding on story points
 
 Assigned the following roles to the following people:
-Frontend: Kerollos, Christopher, Mohamad, Jana AN
+Frontend: Kerollos, Christopher, Mohammad, Jana AN
 Backend : Jana AH, Lyne, Yasmine
 * Jana AH will work on the User model
 * Lyne will work on Event model
@@ -74,13 +74,13 @@ Backend : Jana AH, Lyne, Yasmine
 | **Roll Call** | **List** |
 |----------------|-----------|
 | **Status**     | **Attendees** |
-| ✅ **Present**    | Jana AH, Jana AN, Lyne, Yasmine, Kerollos, Christopher, Mohamad |
+| ✅ **Present**    | Jana AH, Jana AN, Lyne, Yasmine, Kerollos, Christopher, Mohammad |
 | ❌ **Absent**     | – |
 
 
 **Progress Report**
 * Backend team shared progress for database implementation
-* Frontend team needed frontend pages and divide them amongst eachother
+* Frontend team needed frontend pages and divide them amongst each other
 * Made issues for features and assigned them to teammates 
 * Models 
 
@@ -106,7 +106,7 @@ Backend : Jana AH, Lyne, Yasmine
 | **Roll Call** | **List** |
 |----------------|-----------|
 | **Status**     | **Attendees** |
-| ✅ **Present**    | Jana AH, Jana AN, Lyne, Yasmine, Kerollos, Mohamad |
+| ✅ **Present**    | Jana AH, Jana AN, Lyne, Yasmine, Kerollos, Mohammad |
 | ❌ **Absent**     | Christopher |
 
 
@@ -140,7 +140,7 @@ Backend : Jana AH, Lyne, Yasmine
 | **Roll Call** | **List** |
 |----------------|-----------|
 | **Status**     | **Attendees** |
-| ✅ **Present**    | Jana AH, Jana AN, Lyne, Yasmine, Kerollos, Christopher, Mohamad |
+| ✅ **Present**    | Jana AH, Jana AN, Lyne, Yasmine, Kerollos, Christopher, Mohammad |
 | ❌ **Absent**     | – |
 
 
@@ -171,7 +171,7 @@ Backend : Jana AH, Lyne, Yasmine
 | **Roll Call** | **List** |
 |----------------|-----------|
 | **Status**     | **Attendees** |
-| ✅ **Present**    | Jana AH, Lyne, Yasmine, Kerollos, Christopher, Mohamad |
+| ✅ **Present**    | Jana AH, Lyne, Yasmine, Kerollos, Christopher, Mohammad |
 | ❌ **Absent**     | Jana AN |
 
 
@@ -209,7 +209,7 @@ Backend : Jana AH, Lyne, Yasmine
 | **Roll Call** | **List** |
 |----------------|-----------|
 | **Status**     | **Attendees** |
-| ✅ **Present**    | Jana AH, Jana AN, Lyne, Yasmine, Kerollos, Christopher, Mohamad |
+| ✅ **Present**    | Jana AH, Jana AN, Lyne, Yasmine, Kerollos, Christopher, Mohammad |
 | ❌ **Absent**     | – |
                                 
 **Progress Report**
@@ -241,7 +241,7 @@ Backend : Jana AH, Lyne, Yasmine
 | **Roll Call** | **List** |
 |----------------|-----------|
 | **Status**     | **Attendees** |
-| ✅ **Present**    | Jana AH, Jana AN, Yasmine, Kerollos, Christopher, Mohamad |
+| ✅ **Present**    | Jana AH, Jana AN, Yasmine, Kerollos, Christopher, Mohammad |
 | ❌ **Absent**     | Lyne |
                                 
 **Progress Report**
@@ -258,3 +258,28 @@ Backend : Jana AH, Lyne, Yasmine
 * Work on continuous integration
 * Creating more issues for sprint 3
 
+## **Meeting #9**
+***
+| **Info** | **Details** |   
+|-----------|-------------|
+| **Date**  | 16/10/2025  |   
+| **Time**  | 9:30 PM – 10:00 PM |   
+| **Format**| 💻 Online     |   
+ 
+| **Roll Call** | **List** |
+|----------------|-----------|
+| **Status**     | **Attendees** |
+| ✅ **Present**    | Jana AH, Jana AN, Kerollos, Christopher, Mohammad |
+| ❌ **Absent**     |Yasmine, Lyne |
+                                
+**Progress Report**
+* Split the problems with sprint 2 to be fixed amongst ourselves 
+* Looked over everyone's progress
+
+**Problems Encountered**
+* Still some bugs present 
+* Some time management issues because of midterms approaching
+
+**Sharing of information**
+* Some more work should be done to fix our Sprint 2 features
+* Calendar and QR code for student should be done before next meeting with the TA
