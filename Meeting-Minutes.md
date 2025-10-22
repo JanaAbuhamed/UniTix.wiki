@@ -284,7 +284,7 @@ Backend : Jana AH, Lyne, Yasmine
 * Some more work should be done to fix our Sprint 2 features
 * Calendar and QR code for student should be done before next meeting with the TA
 
-## **Meeting #9**
+## **Meeting #10**
 ***
 | **Info** | **Details** |   
 |-----------|-------------|
@@ -309,7 +309,7 @@ Backend : Jana AH, Lyne, Yasmine
 **Sharing of information**
 * Calendar is coming along except for some trouble in the backend
 
-## **Meeting #2**
+## **Meeting #11**
 ***
 | **Info** | **Details** |   
 |-----------|-------------|
