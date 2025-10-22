@@ -283,3 +283,57 @@ Backend : Jana AH, Lyne, Yasmine
 **Sharing of information**
 * Some more work should be done to fix our Sprint 2 features
 * Calendar and QR code for student should be done before next meeting with the TA
+
+## **Meeting #9**
+***
+| **Info** | **Details** |   
+|-----------|-------------|
+| **Date**  | 18/10/2025  |   
+| **Time**  | 9:30 PM – 9:40 PM |   
+| **Format**| 💻 Online     |   
+ 
+| **Roll Call** | **List** |
+|----------------|-----------|
+| **Status**     | **Attendees** |
+| ✅ **Present**    | Jana AH, Kerollos|
+| ❌ **Absent**     |Yasmine, Lyne, Jana AN, Christopher, Mohammad |
+                                
+**Progress Report**
+* Checked on the calendar progress
+
+
+**Problems Encountered**
+* Calendar is still not fully done
+* Some issues connecting to backend
+
+**Sharing of information**
+* Calendar is coming along except for some trouble in the backend
+
+## **Meeting #2**
+***
+| **Info** | **Details** |   
+|-----------|-------------|
+| **Date**  | 19/10/2025  |   
+| **Time**  | 9:30 PM – 10:00 PM |   
+| **Format**| 💻 Online     |   
+ 
+| **Roll Call** | **List** |
+|----------------|-----------|
+| **Status**     | **Attendees** |
+| ✅ **Present**    | Jana AH, Jana AN, Lyne, Yasmine, Christopher, Mohammad |
+| ❌ **Absent**     | Kerollos |
+                                
+**Progress Report**
+* Sprint 2 has been fixed up by Mohammad 
+* Looked over the work done for sprint 2
+* Started dividing the work for sprint 3
+
+**Problems Encountered**
+* Home page still does not show a list of events
+* No body in the team has an idea of how to implement the QR scanner for sprint 3
+
+**Sharing of information**
+* Sprint 2 is ready for evaluation
+* Sprint 3 work has been looked over along with crossing off the parts that have been already done
+
+
