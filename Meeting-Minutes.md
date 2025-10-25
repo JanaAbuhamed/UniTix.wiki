@@ -337,3 +337,28 @@ Backend : Jana AH, Lyne, Yasmine
 * Sprint 3 work has been looked over along with crossing off the parts that have been already done
 
 
+## **Meeting #12**
+***
+| **Info** | **Details** |   
+|-----------|-------------|
+| **Date**  | 21/10/2025  |   
+| **Time**  | 9:00 PM – 9:30 PM |   
+| **Format**| 💻 Online     |   
+ 
+| **Roll Call** | **List** |
+|----------------|-----------|
+| **Status**     | **Attendees** |
+| ✅ **Present**    | Jana AH, Lyne, Yasmine, Mohammad |
+| ❌ **Absent**     | Kerollos, Jana AN, Christopher |
+                                
+**Progress Report**
+* Looking over Mohammad's branch for Sprint 2
+* Tested all of the features that were working
+
+**Problems Encountered**
+* Server wasn't running anymore after the merge 
+
+**Sharing of information**
+* Installed some new requirements some of us didn't have which solved the server issue
+* Discussed how everyone implemented features so we could build on it for the next sprint
+
