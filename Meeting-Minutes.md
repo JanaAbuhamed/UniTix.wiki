@@ -362,3 +362,30 @@ Backend : Jana AH, Lyne, Yasmine
 * Installed some new requirements some of us didn't have which solved the server issue
 * Discussed how everyone implemented features so we could build on it for the next sprint
 
+
+| **Info** | **Details** |   
+|-----------|-------------|
+| **Date**  | 27/10/2025  |   
+| **Time**  | 8:00 PM – 8:40 PM |   
+| **Format**| 💻 Online     |   
+ 
+| **Roll Call** | **List** |
+|----------------|-----------|
+| **Status**     | **Attendees** |
+| ✅ **Present**    | Jana AH, Lyne, Yasmine, Kerollos, Jana AN, Christopher |
+| ❌ **Absent**     | Mohammad |
+                                
+**Progress Report**
+* Divided the work amongst ourselves
+* Curated questions to ask the TA 
+* Looked at the TA's feedback from last sprint to add in sprint 3
+
+**Problems Encountered**
+* Still unsure of how to implement the QR scanner
+* Some features seem tricky to implement (need to watch videos and learn more about it)
+
+**Sharing of information**
+* Additional feature discussion will happen on Thursday when we can talk to the TA directly
+* We should all be done with the majority of our work by Thursday to ask the TA for feedback and ask what she thinks
+* We should be done with all features at least 2 days before the deadline (on the 31st) so we can look over everything and make sure everything works well
+
