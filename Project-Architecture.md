@@ -10,4 +10,5 @@ The _View _contains the application logic, processing user requests, retrieving 
 
 The **SQL database** stores and manages data across various tables such as Student user, Events, and others relevant to the application.
 
+
 <img width="1010" height="969" alt="image" src="https://github.com/user-attachments/assets/448fc040-c93c-4ed6-8560-63e2ce08f3d8" />
