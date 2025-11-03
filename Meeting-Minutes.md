@@ -391,3 +391,59 @@ Backend : Jana AH, Lyne, Yasmine
 * We should all be done with the majority of our work by Thursday to ask the TA for feedback and ask what she thinks
 * We should be done with all features at least 2 days before the deadline (on the 31st) so we can look over everything and make sure everything works well
 
+
+## **Meeting #14**
+***
+| **Info** | **Details** |   
+|-----------|-------------|
+| **Date**  | 30/10/2025  |   
+| **Time**  | 3:00 PM – 4:00 PM |   
+| **Format**| 🧍 In-Person    |
+
+| **Roll Call** | **List** |
+|----------------|-----------|
+| **Status**     | **Attendees** |
+| ✅ **Present**    | Jana AH, Jana AN, Yasmine, Kerollos |
+| ❌ **Absent**     | Lyne, Christopher, Mohammad |
+
+**Progress Report**
+* Asked TA all questions so there are no more confusions
+* Made sure all the finished parts are ready for merging
+
+**Problems Encountered**
+* No body knows the status of the QR code part
+
+**Sharing of information**
+* CSV file is done
+* Calendar is done
+* Everyone has started working on their parts 
+
+
+## **Meeting #13**
+***
+| **Info** | **Details** |   
+|-----------|-------------|
+| **Date**  | 31/10/2025  |   
+| **Time**  | 10:00 PM – 10:30 PM |   
+| **Format**| 💻 Online     |   
+ 
+| **Roll Call** | **List** |
+|----------------|-----------|
+| **Status**     | **Attendees** |
+| ✅ **Present**    | Jana AH, Lyne, Jana AN, Christopher |
+| ❌ **Absent**     | Mohammad, Yasmine, Kerollos |
+                                
+**Progress Report**
+* Looked over all the work done and checked it off the checklist
+* Looked at all other parts and what has been done so far
+* Checked to see if any of the work could be redistributed
+
+**Problems Encountered**
+* Not all members are able to join the meeting even though we have 1 day left
+
+**Sharing of information**
+* All parts have been started
+* Everyone is being cooperative and trying to do their work
+* We are almost done!
+
+
