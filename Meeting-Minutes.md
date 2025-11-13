@@ -439,11 +439,37 @@ Backend : Jana AH, Lyne, Yasmine
 * Checked to see if any of the work could be redistributed
 
 **Problems Encountered**
-* Not all members are able to join the meeting even though we have 1 day left
+* Not all members are able to join the meeting 
 
 **Sharing of information**
 * All parts have been started
 * Everyone is being cooperative and trying to do their work
 * We are almost done!
 
+## **Meeting #16**
+***
+| **Info** | **Details** |   
+|-----------|-------------|
+| **Date**  | 12/11/2025  |   
+| **Time**  | 8:00 PM – 9:00 PM |   
+| **Format**| 💻 Online     |   
+ 
+| **Roll Call** | **List** |
+|----------------|-----------|
+| **Status**     | **Attendees** |
+| ✅ **Present**    | Jana AH, Jana AN, Lyne, Yasmine, Kerollos, Christopher, Mohammad |
+| ❌ **Absent**     | – |
+
+**Progress Report**
+* Checked all Sprint 4 requirements
+* Divided the work amongst us: Yasmine will continue working on the CI structure, Mohammad will start the work on the additional feature with the rest of the members starting on lab report and the presentation
+* Reserved a spot for the presentation time
+
+**Problems Encountered**
+* Some confusion in the way we are meant to represent the data in the report
+
+**Sharing of information**
+* Work has been distributed
+* We will make sure to ask the TA when something is not clear
+* Report and presentation will be started as soon as possible
 
