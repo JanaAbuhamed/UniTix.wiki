@@ -4,9 +4,9 @@ The **backend** follows Django’s MTV (Model–Template–View) architectural p
 
 The _Model_ defines the data structure and interacts with the SQL database through Django’s ORM.
 
-The _Template_ determines how data is presented to the user in HTML.
+The _View_ determines how data is presented to the user in HTML.
 
-The _View_ contains the application logic, processing user requests, retrieving or updating data through the Model, and rendering the appropriate Template in response.
+The _Controller_ contains the application logic, processing user requests, retrieving or updating data through the Model, and rendering the appropriate Template in response.
 
 The **SQL database** stores and manages data across various tables such as Student user, Events, and others relevant to the application.
 
