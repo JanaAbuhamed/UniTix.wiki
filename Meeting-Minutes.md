@@ -63,7 +63,8 @@ Backend : Jana AH, Lyne, Yasmine
 * Still have authentication to work on
 * next meeting: divide features
 
-##  **Meeting #3**
+
+## **Meeting #3**
 ***
 | **Info** | **Details** |   
 |-----------|-------------|
@@ -77,7 +78,6 @@ Backend : Jana AH, Lyne, Yasmine
 | ✅ **Present**    | Jana AH, Jana AN, Lyne, Yasmine, Kerollos, Christopher, Mohammad |
 | ❌ **Absent**     | – |
 
-
 **Progress Report**
 * Backend team shared progress for database implementation
 * Frontend team needed frontend pages and divide them amongst each other
@@ -87,7 +87,6 @@ Backend : Jana AH, Lyne, Yasmine
 **Problems Encountered**
 * Still some issues with API, connecting frontend with backend
 
-
 **Sharing of information**
 * Frontend pages are mostly done except for few that were mentioned in meeting
 * Backend team is getting more comfortable with working with backend
@@ -95,7 +94,8 @@ Backend : Jana AH, Lyne, Yasmine
 * Jana AN will lead with frontend and will assign work for the rest of frontend team
 * Story points to be added to user stories (Jana AN)
 
-##  **Meeting #4**
+
+## **Meeting #4**
 ***
 | **Info** | **Details** |   
 |-----------|-------------|
@@ -109,7 +109,6 @@ Backend : Jana AH, Lyne, Yasmine
 | ✅ **Present**    | Jana AH, Jana AN, Lyne, Yasmine, Kerollos, Mohammad |
 | ❌ **Absent**     | Christopher |
 
-
 **Progress Report**
 * Backend team shared progress for database implementation with TA
 * TA helped backend team with their API connections issues
@@ -120,7 +119,6 @@ Backend : Jana AH, Lyne, Yasmine
 * Some issues with API still persist
 * Each person in the team had a different idea of how the website should run 
 
-
 **Sharing of information**
 * More frontend pages are required
 * Backend team is starting to work on authentication (log in, sign up)
@@ -129,7 +127,8 @@ Backend : Jana AH, Lyne, Yasmine
 * Worked together as back and front end to discuss any difficulties and possible solutions
 * Frontend team now consists off just Jana AN with Jana AH helping out
 
-##  **Meeting #5**
+
+## **Meeting #5**
 ***
 | **Info** | **Details** |   
 |-----------|-------------|
@@ -143,7 +142,6 @@ Backend : Jana AH, Lyne, Yasmine
 | ✅ **Present**    | Jana AH, Jana AN, Lyne, Yasmine, Kerollos, Christopher, Mohammad |
 | ❌ **Absent**     | – |
 
-
 **Progress Report**
 * Frontend is now completely finished
 * TA has given an idea of what has to be done through communication on discord
@@ -153,14 +151,14 @@ Backend : Jana AH, Lyne, Yasmine
 * Difficult to solve merge conflicts encountered on branches that were not supposed to be causing issues
 * Some confusion the incoming frontend team is having with understanding backend
 
-
 **Sharing of information**
 * Work in the backend was now split among everyone
 * Together went over some issues happening and discussed possible solutions
 * Reviewed sprint 2 requirements to ensure everyone was on the right track
 * API connections are making more sense to everyone, backend team explained process to incoming frontend team
 
-##  **Meeting #6**
+
+## **Meeting #6**
 ***
 | **Info** | **Details** |   
 |-----------|-------------|
@@ -173,7 +171,6 @@ Backend : Jana AH, Lyne, Yasmine
 | **Status**     | **Attendees** |
 | ✅ **Present**    | Jana AH, Lyne, Yasmine, Kerollos, Christopher, Mohammad |
 | ❌ **Absent**     | Jana AN |
-
 
 **Progress Report**
 * API connection (back/front) is now 70% complete
@@ -190,13 +187,13 @@ Backend : Jana AH, Lyne, Yasmine
 * Issues with organizer profile update feature (to fix)
 * Yasmine encountered issues with organizer login
 
-
 **Sharing of information**
 * Progress with APIs was shared among teammates
 * Chris finished up events page
 * Admin panel is discussed and ultimately assigned to Chris to work on (similar to work he did on events page for student dashboard)
 * Features are tested 
 * Fixing events list so it just shows only ACCEPTED events and not PENDING
+
 
 ## **Meeting #7**
 ***
@@ -230,6 +227,7 @@ Backend : Jana AH, Lyne, Yasmine
 * Fixing up meeting minutes
 * Quickly discuss what will happen in next meeting and a quick look at sprint 3
 
+
 ## **Meeting #8**
 ***
 | **Info** | **Details** |   
@@ -258,6 +256,7 @@ Backend : Jana AH, Lyne, Yasmine
 * Work on continuous integration
 * Creating more issues for sprint 3
 
+
 ## **Meeting #9**
 ***
 | **Info** | **Details** |   
@@ -284,6 +283,7 @@ Backend : Jana AH, Lyne, Yasmine
 * Some more work should be done to fix our Sprint 2 features
 * Calendar and QR code for student should be done before next meeting with the TA
 
+
 ## **Meeting #10**
 ***
 | **Info** | **Details** |   
@@ -301,13 +301,13 @@ Backend : Jana AH, Lyne, Yasmine
 **Progress Report**
 * Checked on the calendar progress
 
-
 **Problems Encountered**
 * Calendar is still not fully done
 * Some issues connecting to backend
 
 **Sharing of information**
 * Calendar is coming along except for some trouble in the backend
+
 
 ## **Meeting #11**
 ***
@@ -446,6 +446,7 @@ Backend : Jana AH, Lyne, Yasmine
 * Everyone is being cooperative and trying to do their work
 * We are almost done!
 
+
 ## **Meeting #16**
 ***
 | **Info** | **Details** |   
@@ -472,4 +473,33 @@ Backend : Jana AH, Lyne, Yasmine
 * Work has been distributed
 * We will make sure to ask the TA when something is not clear
 * Report and presentation will be started as soon as possible
+
+
+## **Meeting #17**
+***
+| **Info** | **Details** |   
+|-----------|-------------|
+| **Date**  | 20/11/2025  |   
+| **Time**  | 1:30 PM – 2:30 PM |   
+| **Format**| 🧍 In-Person    |
+
+| **Roll Call** | **List** |
+|----------------|-----------|
+| **Status**     | **Attendees** |
+| ✅ **Present**    | Jana AH, Jana AN, Lyne, Yasmine, Kerollos, Christopher, Mohammad |
+| ❌ **Absent**     | – |
+
+**Progress Report**
+* Discussed what should be done with the report and presentation
+* Divided the work amongst ourselves so that we can start working 
+* Mock payment is entirely done and needs to be merged into main
+
+**Problems Encountered**
+* Some questions we need to ask the TA about before working on certain parts
+* Some parts need to be completely done before writing the report
+
+**Sharing of information**
+* The work has been divided accordingly
+* Programming part is almost completely done
+* Report has been started
 
