@@ -503,3 +503,31 @@ Backend : Jana AH, Lyne, Yasmine
 * Programming part is almost completely done
 * Report has been started
 
+
+## **Meeting #18**
+***
+| **Info** | **Details** |   
+|-----------|-------------|
+| **Date**  | 23/11/2025  |   
+| **Time**  | 9:30 PM – 10:30 PM |   
+| **Format**| 💻 Online     |   
+ 
+| **Roll Call** | **List** |
+|----------------|-----------|
+| **Status**     | **Attendees** |
+| ✅ **Present**    | Jana AH, Jana AN, Lyne, Kerollos, Christopher, Mohammad |
+| ❌ **Absent**     | Yasmine |
+
+**Progress Report**
+* Divided what was left of the presentation amongst ourselves
+* Looked at the work that was already done and ensured it was okay
+* Took a look at the TA's suggestions and will implement them
+
+**Problems Encountered**
+* Some confusions in some sprint 4 requirements that will be brought up to the TA
+
+**Sharing of information**
+* Big part of the report and presentation is done
+* Code is done just requires some visual improvement for the website
+
+
